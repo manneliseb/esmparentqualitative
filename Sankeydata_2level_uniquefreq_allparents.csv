@@ -1,0 +1,184 @@
+"source","target","level_source","level_target","value"
+"Social activity/event (with children)","Activity (social)",3,2,18
+"Celebration","Activity (social)",3,2,11
+"Visitors at the house","Activity (social)",3,2,10
+"Social activity/event (without children)","Activity (social)",3,2,9
+"Physical activity","Activity (general)",3,2,9
+"Social activity/event (unspecified re: children)","Activity (social)",3,2,5
+"Mealtime","Activity (general)",3,2,3.5
+"Mealtime","Household/childcare task",3,2,3.5
+"Childcare/household tasks mainly managed by others (not partner - extended family or babysitter)","Division of childcare tasks",3,2,16
+"Household tasks/chores/cleaning","Household/childcare task",3,2,13
+"Childcare/household tasks mainly managed by partner","Division of childcare tasks",3,2,11
+"Childcare/household tasks performed mainly by self","Division of childcare tasks",3,2,9
+"Transporting child(ren) from one place to another","Household/childcare task",3,2,7
+"Support from partner (explicit mention)","Division of childcare tasks",3,2,5
+"Childcare/household tasks mainly managed by partner (implied)","Division of childcare tasks",3,2,4
+"Partner cleaned/did household tasks","Division of childcare tasks",3,2,4
+"Discussion on division of coparenting tasks","Division of childcare tasks",3,2,4
+"Nursing or bottle-feeding","Household/childcare task",3,2,3
+"Supporting partner with childcare tasks","Division of childcare tasks",3,2,2
+"Partner did LESS childcare/household tasks than usual today","Division of childcare tasks",3,2,1
+"Partner did MORE childcare/household tasks than usual today","Division of childcare tasks",3,2,1
+"Pumping milk","Household/childcare task",3,2,1
+"Postponing household tasks/general procrastination","Household/childcare task",3,2,1
+"Child(ren) sick","Sickness",3,2,24
+"Self sick","Sickness",3,2,19
+"Holiday (time off work)","Setting",3,2,12
+"Transition time for child(ren)","Shifting rhythms",3,2,12
+"Stress (from work/not immediate family)","Stress",3,2,8
+"Time in nature/outside","Setting",3,2,8
+"Medical procedure/visit for child(ren)","Medical/therapist visit",3,2,7
+"Accumulation","Stress",3,2,7
+"Tense climate at home","Context (negative, interactional)",3,2,7
+"Partner sick","Sickness",3,2,6
+"Transition time for self","Shifting rhythms",3,2,6
+"Teleworking","Setting",3,2,6
+"Good weather","Context (weather)",3,2,6
+"Stressed","Stress",3,2,5
+"Household rhythm shifting","Shifting rhythms",3,2,6
+"Medical procedure/visit for self","Medical/therapist visit",3,2,4
+"Accident","Context (negative, outside)",3,2,2
+"Symptoms/etc linked with pregnancy","Context (neutral)",3,2,2
+"Transition time for partner","Shifting rhythms",3,2,2
+"Bad weather","Context (weather)",3,2,2
+"Missing/took off work/school","Setting",3,2,2
+"Medication for self","Context (neutral)",3,2,2
+"Conflict (unspecified)","Context (negative, interactional)",3,2,2
+"Changing (parenting) principles","Shifting rhythms",3,2,1
+"Bad news","Context (negative, outside)",3,2,1
+"Medical procedure/visit for partner","Medical/therapist visit",3,2,1
+"Therapy session (for self; family; or child)","Medical/therapist visit",3,2,1
+"Intrusive or painful memories","Context (negative, self)",3,2,1
+"Conflict with separated partner","Context (negative, interactional)",3,2,1
+"Partner stressed/overwhelmed","Context (partner)",3,2,1.5
+"Partner stressed/overwhelmed","Stress",3,2,1.5
+"Difficult day (explicit)","Evaluations (bad times)",3,2,20
+"About answering daily survey/more information","ESM-question related",3,2,15
+"Good day (explicit)","Evaluation (good times)",3,2,14
+"Difficult day (implied)","Evaluations (bad times)",3,2,8
+"Busy day (implied)","Evaluations (pace of day)",3,2,8
+"Good day (implied)","Evaluation (good times)",3,2,6
+"Great day (explicit)","Evaluation (good times)",3,2,6
+"Calm day (implied)","Evaluations (pace of day)",3,2,5
+"Reasons for not answering daily survey","ESM-question related",3,2,4
+"Difficult moments (explicit)","Evaluations (bad times)",3,2,5
+"Busy day","Evaluations (pace of day)",3,2,4
+"Good moments (explicit)","Evaluation (good times)",3,2,3
+"Productive day","Evaluations (pace of day)",3,2,3
+"Calm day (explicit)","Evaluations (pace of day)",3,2,3
+"Frustrated (implied)","Emotion (negative)",3,2,12
+"Angry with child(ren)","Emotion (negative)",3,2,8
+"Worrying about child(ren) (implied)","Future-oriented feelings (worry; negative)",3,2,7
+"Regretful","Emotion (negative)",3,2,6
+"Regretful (implied)","Emotion (negative)",3,2,6
+"Apprehensive/worrying about the future","Future-oriented feelings (worry; negative)",3,2,6
+"Lacking patience","Patience (Lacking)",3,2,5
+"Overwhelmed (implied)","Overwhelmed",3,2,5
+"Worrying about child(ren)","Future-oriented feelings (worry; negative)",3,2,4
+"Irritable","Feeling (negative)",3,2,4
+"Crying/wanting to cry","Feeling (negative)",3,2,4
+"Overwhelmed (explicit)","Overwhelmed",3,2,3
+"Confident about parenting/future outlook","Future-oriented feelings (positive)",3,2,3
+"Guilt","Emotion (negative)",3,2,3
+"Joy","Emotion (positive)",3,2,2
+"Emotional pain/hurt (not further specified)","Emotion (negative)",3,2,2
+"Angry with self","Emotion (negative)",3,2,2
+"Sad","Emotion (negative)",3,2,2
+"Anxious","Anxiety",3,2,2
+"Angry with self (implied)","Emotion (negative)",3,2,2
+"Angry with child(ren) (implied)","Emotion (negative)",3,2,2
+"Frustrated","Emotion (negative)",3,2,3
+"Wanting to abandon parenting","Overwhelmed",3,2,2
+"Anticipating future good/fun events","Future-oriented feelings (positive)",3,2,1
+"Pride","Emotion (positive)",3,2,1
+"Relief","Emotion (positive)",3,2,1
+"Panic attack","Anxiety",3,2,1
+"Joy (implied)","Emotion (positive)",3,2,1
+"Pride (implied)","Emotion (positive)",3,2,1
+"Grief (implied)","Emotion (negative)",3,2,1
+"Worrying about raising child(ren) alone","Future-oriented feelings (worry; negative)",3,2,1
+"Self-compassion","Emotion (positive)",3,2,1
+"Afraid","Emotion (negative)",3,2,1
+"Hope","Emotion (positive)",3,2,1
+"At the end of one's patience/strength","Patience (Lacking)",3,2,1.5
+"At the end of one's patience/strength","Overwhelmed",3,2,1.5
+"Hopelessness","Emotion (negative)",3,2,1
+"Hopelessness","Overwhelmed",3,2,1
+"Detachment","Feeling (negative)",3,2,0.5
+"Detachment","Overwhelmed",3,2,0.5
+"It will pass","Reflecting/processing",3,2,1.5
+"It will pass","Future-oriented feelings (positive)",3,2,1.5
+"Feeling like abandoned child(ren)","Identity (parental)",3,2,0.5
+"Feeling like abandoned child(ren)","Overwhelmed",3,2,0.5
+"Feeling isolated/alienated","Lacking support",3,2,1.5
+"Feeling isolated/alienated","Feeling (negative)",3,2,1.5
+"Feeling need for rest/resourcing","Tiredness (parent)",3,2,4
+"Feeling need for rest/resourcing","Overwhelmed",3,2,4
+"Reflecting on identity","Identity",3,2,7
+"Difficulty accepting/managing own emotions","Reflecting/processing",3,2,2
+"Difficulty finding meaning in life","Identity",3,2,1
+"Lack of agency (implied)","Identity (parental)",3,2,1
+"Not able to be parent want to be","Identity (parental)",3,2,1
+"Some children gone (whole day)","Movements of children",3,2,13
+"Partner gone","Movements of partner",3,2,12
+"Traveling/on vacation with child(ren)","Movement of family member",3,2,11
+"All children gone","Movements of children",3,2,8
+"Child(ren) taking part in activity without parent (camp etc)","Movements of children",3,2,7
+"Self gone (whole day)/no time with children","Movement (self)",3,2,3
+"Played with child(ren)/quality time with children","Parent-child interaction (positive)",3,2,16
+"Difficulty managing children","Parenting (difficulties)",3,2,16
+"Difficulty managing children (implied)","Parenting (difficulties)",3,2,10
+"Child(ren) crying/complaining","Child's behavior (perceived negatively)",3,2,9
+"Children played with friends/with other children","Child's behavior (perceived positively)",3,2,8
+"Child misbehaving (betises/etc)","Child's behavior (perceived negatively)",3,2,8
+"Conflict with child(ren)","Parent-child interaction (negative)",3,2,7
+"Child agitated/overwhelmed","Child's behavior (perceived negatively)",3,2,7
+"Child(ren) behaving well/in good spirits","Child's behavior (perceived positively)",3,2,5
+"Child(ren) having a difficult time emotionally","Reflecting on children's behavior",3,2,5
+"Child(ren) helped with chores/household tasks","Child's behavior (perceived positively)",3,2,4
+"Difficulty communicating with child(ren)","Parent-child interaction (negative)",3,2,3
+"Helping child(ren) manage emotions/feelings","Parenting (emotion-related)",3,2,2
+"Putting in effort to make child(ren)'s day good","Parenting (striving)",3,2,2
+"Child had tantrum","Child's behavior (perceived negatively)",3,2,2
+"Wanting everything perfect","Parenting (striving)",3,2,1
+"Conflict with child(ren) (implied)","Parent-child interaction (negative)",3,2,1
+"Putting in effort to make child(ren)'s day good (implied)","Parenting (striving)",3,2,1
+"Long-standing/regular conflict","Parent-child interaction (negative)",3,2,1
+"Physical violence toward child(ren)","Parent-child interaction (negative)",3,2,1
+"Avoiding conflict with child(ren)","Parent-child interaction (negative)",3,2,1
+"Conflicts between siblings","Child's behavior (perceived negatively)",3,2,1
+"Children played on their own/entertained themselves","Child's behavior (perceived positively)",3,2,1
+"Conflicts between siblings (implied)","Child's behavior (perceived negatively)",3,2,1
+"Not understanding child(ren)'s behavior/actions","Reflecting on children's behavior",3,2,1
+"Not understanding child(ren)'s behavior/actions","Parenting (difficulties)",3,2,1
+"Quality time with partner","Interaction with partner (positive)",3,2,10
+"Tension with partner","Interaction with partner (negative)",3,2,6
+"Conflict with partner","Interaction with partner (negative)",3,2,4
+"Getting along better/well with partner (or less conflicts than previously)","Interaction with partner (positive)",3,2,2
+"Help from family/friends","Support",3,2,21
+"No help from others","Lacking support",3,2,2
+"Social sharing","Support (social/emotional)",3,2,2
+"Single parenting & resultant lack of resources/support","Lacking support",3,2,2
+"Received help (unspecified)","Support",3,2,1
+"Lack of financial resources","Lacking resources",3,2,1
+"Little time with child(ren)","Time with children",3,2,21
+"Difficulty managing work schedule with other household schedules (watching kids/school; partner's schedule)","Time with children",3,2,9
+"Little time with child(ren) (implied)","Time with children",3,2,7
+"More time with kids than usual","Time with children",3,2,7
+"Little time with partner","Time with partner",3,2,6
+"Automatic pilot/routine","Time (general)",3,2,5
+"Would like more time with child(ren)","Time with children",3,2,3
+"Would like more time with child(ren) (implied)","Time with children",3,2,1
+"Lack of sleep/bad night's rest","Lack of sleep/rest (parent)",3,2,14
+"Tired (self)","Tiredness (parent)",3,2,24
+"Resting/taking time for oneself","Rest (parent)",3,2,16
+"Child(ren) tired","Tiredness (child)",3,2,11
+"Children waking parent up at night","Lack of sleep/rest (parent)",3,2,12
+"Children waking parent up at night (implied)","Lack of sleep/rest (parent)",3,2,6
+"Child(ren) rested/slept","Rest (child)",3,2,6
+"Good night's rest/sleep","Rest (parent)",3,2,5
+"Child(ren) had high energy","Energy (child)",3,2,2
+"Not able to rest/do leisure activities","Tiredness (parent)",3,2,2
+"Wanting isolation/time to oneself","Need for rest (parent)",3,2,2
+"Feeling need for rest/resourcing (implied)","Tiredness (parent)",3,2,2
