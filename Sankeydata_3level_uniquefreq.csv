@@ -7,7 +7,7 @@
 "Social activity/event (unspecified re: children)","Activity (social)",3,2,5,1,4
 "Mealtime","Activity (general)",3,2,7,2,5
 "Mealtime","Household/childcare task",3,2,7,2,5
-"Childcare/household tasks mainly managed by others (not partner - extended family or babysitter)","Division of childcare tasks",3,2,16,6,10
+"Childcare/household tasks mainly managed by others","Division of childcare tasks",3,2,16,6,10
 "Household tasks/chores/cleaning","Household/childcare task",3,2,13,2,11
 "Childcare/household tasks mainly managed by partner","Division of childcare tasks",3,2,11,2,9
 "Childcare/household tasks performed mainly by self","Division of childcare tasks",3,2,9,2,7
@@ -155,7 +155,7 @@
 "Quality time with partner","Interaction with partner (positive)",3,2,10,1,9
 "Tension with partner","Interaction with partner (negative)",3,2,6,0,6
 "Conflict with partner","Interaction with partner (negative)",3,2,4,0,4
-"Getting along better/well with partner (or less conflicts than previously)","Interaction with partner (positive)",3,2,2,0,2
+"Getting along better/less conflicts with partner","Interaction with partner (positive)",3,2,2,0,2
 "Help from family/friends","Support",3,2,21,5,16
 "No help from others","Lacking support",3,2,2,1,1
 "Social sharing","Support (social/emotional)",3,2,2,1,1
@@ -163,7 +163,7 @@
 "Received help (unspecified)","Support",3,2,1,0,1
 "Lack of financial resources","Lacking resources",3,2,1,1,0
 "Little time with child(ren)","Time with children",3,2,21,6,15
-"Difficulty managing work schedule with other household schedules (watching kids/school; partner's schedule)","Time with children",3,2,9,1,8
+"Difficulty managing work schedule with other household schedules","Time with children",3,2,9,1,8
 "Little time with child(ren) (implied)","Time with children",3,2,7,0,7
 "More time with kids than usual","Time with children",3,2,7,2,5
 "Little time with partner","Time with partner",3,2,6,0,6
