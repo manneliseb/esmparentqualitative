@@ -221,10 +221,10 @@
 "Lacking support","Resources,Feelings",2,1,7,5,2
 "Lacking support","Resources",2,1,7,5,2
 "Medical/therapist visit","Context",2,1,13,5,8
-"Movement (self)","Movements (day)",2,1,3,2,1
-"Movement of family member","Movements (day)",2,1,11,2,9
-"Movements of children","Movements (day)",2,1,28,9,19
-"Movements of partner","Movements (day)",2,1,12,1,11
+"Movement (self)","Movements",2,1,3,2,1
+"Movement of family member","Movements",2,1,11,2,9
+"Movements of children","Movements",2,1,28,9,19
+"Movements of partner","Movements",2,1,12,1,11
 "Need for rest (parent)","Tiredness/rest",2,1,2,2,0
 "Overwhelmed","Feelings",2,1,25,14,11
 "Overwhelmed","Feelings,Feelings",2,1,25,14,11
